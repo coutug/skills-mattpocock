@@ -14,6 +14,6 @@ Run typechecking regularly, single test files regularly, and the full test suite
 
 Create a new worktree and branche to work on except if told otherwise. Name the branche with a short name representing the issue.
 
-Once done, commit your work to the current branch.
+If the ticket has checkboxes, check them as you complete them to track work.
 
-Then call the Skill tool with "code-review" to review the work. Commit any fixes on top.
+Once done, commit your work to the current branch.
